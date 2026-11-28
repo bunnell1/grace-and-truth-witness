@@ -22,6 +22,7 @@ const situations = [
   {
     id: "bible-contradictions",
     title: "The Bible is full of contradictions",
+    video: "https://www.youtube.com/embed/Av6Nnn0RR8g",
     behind: "Usually based on second-hand claims or surface-level differences in parallel accounts. Rarely has the person examined the texts carefully.",
     principles: "Apparent difficulties are best examined with the text itself. The Bible has been carefully preserved and the main message is clear.",
     scriptures: ["2 Timothy 3:16", "Psalm 19:7"],
