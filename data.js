@@ -12,6 +12,7 @@ const situations = [
   {
     id: "all-religions",
     title: "All religions lead to God",
+    video: "https://www.youtube.com/embed/ceMeleoMaK8",
     behind: "A desire for tolerance or a belief that sincerity is enough. Often comes from a culture that treats all religious claims as equally valid.",
     principles: "Jesus claimed to be the only way (John 14:6). The gospel is exclusive in its claim about Christ and inclusive in its invitation to every person.",
     scriptures: ["John 14:6", "Acts 4:12", "1 Timothy 2:5"],
