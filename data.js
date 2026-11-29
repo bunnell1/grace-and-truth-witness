@@ -36,6 +36,8 @@ const situations = [
 {
     id: "evolution",
     title: "Evolution proves the Bible is wrong",
+    reflect: "When someone says evolution proves the Bible is wrong, have they usually studied both carefully?",
+    action: "This week, ask one person: 'Which parts of the Bible do you think evolution contradicts?' Then offer to look at one passage together.",
     behind: "A common assumption that science and the Bible are in conflict, often without careful study of either.",
     principles: "The Bible is not a science textbook. It tells us who made the world and why. Many Christians hold different views on the details of origins.",
     scriptures: ["Genesis 1:1", "Psalm 19:1", "Colossians 1:16"],
@@ -57,6 +59,8 @@ const situations = [
 {
     id: "spiritual-not-religious",
     title: "I'm spiritual but not religious",
+    reflect: "What do people usually mean when they say they are spiritual but not religious?",
+    action: "This week, ask someone what they mean by spiritual, then share John 4:24.",
     behind: "A desire for personal spirituality without accountability or institutional religion. Often a reaction to bad experiences with church.",
     principles: "Jesus calls people into relationship with Himself and into the church. Spirituality without the gospel is incomplete.",
     scriptures: ["John 4:24", "Acts 2:42", "Hebrews 10:25"],
@@ -77,6 +81,8 @@ const situations = [
 {
     id: "lgbtq",
     title: "I'm gay / LGBTQ+ and God made me this way",
+    reflect: "How can you speak clearly about sexuality while still showing the love and forgiveness of Christ?",
+    action: "This week, read 1 Corinthians 6:9-11 and be ready to point to both the warning and the promise of being washed.",
     behind: "A desire for affirmation, or the belief that desire equals identity and design.",
     principles: "Scripture teaches that sexual intimacy is for marriage between a man and a woman. Desire does not define us. The gospel offers forgiveness and a new identity in Christ.",
     scriptures: ["Genesis 1:27", "1 Corinthians 6:9-11", "Romans 1:26-27"],
@@ -97,6 +103,8 @@ const situations = [
 {
     id: "raised-church",
     title: "I was raised in church but it didn't stick",
+    reflect: "Why do some people who grew up in church walk away? Bad teaching, hypocrisy, or something else?",
+    action: "This week, ask one person who grew up in church what they actually heard about the gospel.",
     behind: "Often a lack of personal faith, bad experiences, or never hearing the gospel clearly. Sometimes resentment toward family or church.",
     principles: "Being raised in church is not the same as knowing Christ. The gospel must be received personally.",
     scriptures: ["John 3:3", "Matthew 7:21-23"],
@@ -106,6 +114,8 @@ const situations = [
 {
     id: "problem-of-evil",
     title: "If God is good, why is there so much suffering?",
+    reflect: "How do you hold together God's goodness and the reality of suffering without giving a shallow answer?",
+    action: "This week, be ready to say: 'The Bible does not ignore suffering. It shows us a God who entered it in Christ.'",
     behind: "Often personal pain or a genuine struggle with how a good God can allow evil. Sometimes used as a reason to reject God without examining the alternative.",
     principles: "Scripture shows that God is sovereign, that evil is real, and that He has acted in Christ to overcome it. The cross is where a good God entered suffering.",
     scriptures: ["Romans 8:28", "Genesis 50:20", "John 16:33"],
@@ -115,6 +125,8 @@ const situations = [
 {
     id: "science-faith",
     title: "Science and faith can't both be true",
+    reflect: "Do people you talk to assume science and faith are enemies, or have they seen faithful scientists?",
+    action: "This week, mention one area where science and Scripture are not in conflict, and invite a conversation.",
     behind: "A common cultural narrative that treats science and Christianity as opposites. Often based on a limited view of both.",
     principles: "The God who made the world is the God who reveals Himself in Scripture. Science describes the creation; the Bible tells us why it exists and who made it.",
     scriptures: ["Genesis 1:1", "Psalm 19:1", "Colossians 1:16"],
@@ -136,6 +148,8 @@ const situations = [
 {
     id: "bible-outdated",
     title: "The Bible is outdated",
+    reflect: "When someone says the Bible is outdated, what are they usually objecting to?",
+    action: "This week, ask: 'Which parts seem outdated to you?' Then open one of those passages together.",
     behind: "An assumption that ancient texts cannot speak to modern life, or discomfort with moral teachings that conflict with current culture.",
     principles: "The Bible addresses the human heart, which does not change. Its message is as relevant today as when it was written.",
     scriptures: ["Hebrews 4:12", "Isaiah 40:8"],
@@ -145,6 +159,8 @@ const situations = [
 {
     id: "hypocrites",
     title: "The church is full of hypocrites",
+    reflect: "How do you acknowledge real hypocrisy in the church without letting it become an excuse to reject Christ?",
+    action: "This week, be ready to say: 'You're right that the church has hypocrites. Jesus spoke against them too. That is why we need Him.'",
     behind: "Real disappointment with Christians or a way to dismiss the message without dealing with Christ Himself.",
     principles: "The church is made of sinners who are being changed. Hypocrisy is real, but it does not change the truth of the gospel or the character of Christ.",
     scriptures: ["Romans 3:23", "1 John 1:8-9"],
@@ -154,6 +170,8 @@ const situations = [
 {
     id: "trinity",
     title: "The Trinity doesn't make sense",
+    reflect: "How would you explain the Trinity simply without using confusing illustrations?",
+    action: "This week, practice saying: 'The Bible teaches one God who exists as Father, Son, and Holy Spirit. We do not fully understand it, but we believe what Scripture says.'",
     behind: "Difficulty with the doctrine of one God in three persons, or a desire for a simpler view of God.",
     principles: "The Trinity is how God has revealed Himself. It is not a human invention. We accept it because Scripture teaches it.",
     scriptures: ["Matthew 28:19", "John 1:1", "2 Corinthians 13:14"],
@@ -163,6 +181,8 @@ const situations = [
 {
     id: "crusades",
     title: "What about the Crusades / the church's bad history?",
+    reflect: "How do you respond to the church's failures in history without defending sin or abandoning the gospel?",
+    action: "This week, acknowledge that Christians have done evil things, then point to Jesus, who never did.",
     behind: "A way to dismiss Christianity because of the failures of people who claimed it.",
     principles: "The failures of Christians do not change the truth of the gospel or the character of Christ. The church is made of sinners.",
     scriptures: ["Romans 3:23", "1 John 1:8-9"],
@@ -172,6 +192,8 @@ const situations = [
 {
     id: "why-jesus",
     title: "Why Jesus and not other religious figures?",
+    reflect: "What makes Jesus different from other religious figures in the claims He made about Himself?",
+    action: "This week, ask someone what they think Jesus claimed about Himself, then open John 14:6 or John 8:58.",
     behind: "A desire to treat all religious leaders as equal, or uncertainty about what makes Jesus unique.",
     principles: "Jesus claimed to be God and rose from the dead. Other religious figures did not. The gospel stands or falls on who Jesus is.",
     scriptures: ["John 14:6", "1 Corinthians 15:3-4", "Acts 4:12"],
