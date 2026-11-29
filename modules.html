@@ -160,7 +160,7 @@ function positionTip(e) {
 
 renderModules();
 const params = new URLSearchParams(location.search);
-const openId = params.get('id');
+const openId = params.get('id') || (location.hash ? location.hash.slice(1) : null);
 if (openId) {
   const item = (modules || []).find(m => m.id === openId);
   if (item) showModule(item);
