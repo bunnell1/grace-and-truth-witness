@@ -2,6 +2,8 @@ const situations = [
 {
     id: "hell",
     title: "A loving God wouldn't send people to hell",
+    reflect: "How do you hold together God's justice and God's love when someone objects to hell?",
+    action: "This week, be ready to say: 'The Bible presents hell as the just consequence of rejecting God, and it presents Christ as the way of escape.'",
     behind: "A struggle with the justice of God or a desire to avoid the seriousness of sin and judgment.",
     principles: "Hell is the just consequence of rejecting God. God's love is shown in providing a way of escape through Christ.",
     scriptures: ["Matthew 25:46", "John 3:16", "2 Peter 3:9"],
@@ -23,6 +25,8 @@ const situations = [
 {
     id: "dont-judge",
     title: "Don't judge me / Christians are judgmental",
+    reflect: "When someone says 'don't judge me,' are they reacting to hypocrisy, or avoiding accountability?",
+    action: "This week, when a moral topic comes up, ask: 'Can we look at what the Bible actually says about this together?'",
     behind: "A desire to avoid moral accountability or a reaction to unkind Christians. Sometimes a misunderstanding of what judgment means.",
     principles: "Jesus warned against hypocritical judgment, but He also called people to repent. Love and truth go together.",
     scriptures: ["Matthew 7:1-5", "John 7:24", "Galatians 6:1"],
@@ -62,6 +66,8 @@ const situations = [
 {
     id: "too-bad",
     title: "I'm too bad for God to forgive me",
+    reflect: "Do the people you talk to know that the gospel is for sinners, or do they think they have to clean themselves up first?",
+    action: "This week, share Romans 5:8 with someone: Christ died for us while we were still sinners.",
     behind: "Genuine guilt or a misunderstanding of the depth of God's grace. Sometimes used to avoid dealing with repentance.",
     principles: "No one is beyond the reach of the gospel. Christ died for sinners, not for the righteous.",
     scriptures: ["1 Timothy 1:15", "Romans 5:8", "Isaiah 1:18"],
@@ -80,6 +86,8 @@ const situations = [
 {
     id: "no-church",
     title: "I don't need church; I can just believe on my own",
+    reflect: "Why do people resist the idea of church? Bad experiences, or a desire to keep faith private?",
+    action: "This week, invite one person to church or to read a passage with you.",
     behind: "A desire for personal faith without accountability, or bad experiences with church.",
     principles: "The New Testament assumes believers are part of a local church. Faith is personal, but it is not private.",
     scriptures: ["Hebrews 10:24-25", "Acts 2:42", "Ephesians 4:11-16"],
