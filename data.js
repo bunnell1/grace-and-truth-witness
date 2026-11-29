@@ -240,7 +240,37 @@ const modules = [
     scriptures: ["1 Peter 3:1-2", "Deuteronomy 6:6-7"],
     homework: ["Pray daily for one family member.", "Look for one natural opening this week and speak briefly."],
     furtherReading: [{ title: "Leading Your Child to Christ", url: "https://www.amazon.com/dp/1938267842" }]
-  }
+  },
+  {
+    id: "fear-of-man",
+    title: "Why We Struggle to Speak",
+    summary: "Fear of man and the desire to be liked often keep us silent.",
+    content: "Most of us want to share Christ, but we also want to be liked. Fear of rejection, of saying the wrong thing, or of damaging a relationship can keep us quiet. Scripture calls this the fear of man. The remedy is not more technique. It is a greater fear of God and a deeper love for people. Jesus said, 'Do not fear those who kill the body but cannot kill the soul.' Our task is to speak faithfully. The result belongs to the Lord.",
+    why: "Naming the fear helps you bring it to God instead of being controlled by it. Boldness grows as the fear of God grows.",
+    scriptures: ["Proverbs 29:25", "Matthew 10:28", "Galatians 1:10"],
+    homework: ["Write down one conversation you have avoided and why.", "Pray that God would give you a greater fear of Him than of people.", "Ask one trusted believer to pray with you about a specific person."],
+    furtherReading: [{ title: "When People Are Big and God Is Small by Edward Welch", url: "https://www.amazon.com/dp/1629958077" }]
+  },
+  {
+    id: "follow-up",
+    title: "Following Up After a Conversation",
+    summary: "A single conversation is rarely the end of the story.",
+    content: "Most people need more than one conversation. Following up shows that you care about the person, not just the outcome. It can be as simple as a text, a book, a passage to read, or an invitation to church. Pray for them between conversations. Look for natural openings. Do not pressure. Do not disappear.",
+    why: "Following up keeps the door open and shows genuine care. It also gives the Spirit more opportunities to work.",
+    scriptures: ["1 Corinthians 3:6-7", "Colossians 4:5-6"],
+    homework: ["Send a short follow-up message to someone you have spoken with.", "Offer one next step (a passage, a book, or an invitation).", "Pray for that person by name this week."],
+    furtherReading: [{ title: "Honest Evangelism by Rico Tice", url: "https://www.amazon.com/Honest-Evangelism-Rico-Tice/dp/190991939X" }]
+  },
+  {
+    id: "objections",
+    title: "Handling Common Objections",
+    summary: "People raise the same questions again and again.",
+    content: "Most objections are not new. 'I'm a good person.' 'All religions lead to God.' 'The Bible is full of contradictions.' The goal is not to win an argument. The goal is to answer clearly, point to Christ, and leave the door open. Listen first. Ask what they mean. Then open Scripture. Be ready to say, 'Can we look at what the Bible actually says about that?'",
+    why: "Familiarity with common objections keeps you from being surprised and helps you stay calm and clear.",
+    scriptures: ["1 Peter 3:15", "2 Timothy 2:24-25"],
+    homework: ["Review three situations on this site that you are most likely to hear.", "Practice one response out loud.", "Pray for an opportunity to use it."],
+    furtherReading: [{ title: "Questioning Evangelism by Randy Newman", url: "https://www.amazon.com/dp/0825447801" }]
+  },
 ];
 
 const toolkitItems = [
