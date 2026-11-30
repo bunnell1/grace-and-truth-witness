@@ -2,6 +2,7 @@ const situations = [
 {
     id: "hell",
     title: "A loving God wouldn't send people to hell",
+    video: "https://www.youtube.com/embed/F4bcfn_BjPE",
     reflect: "How do you hold together God's justice and God's love when someone objects to hell?",
     action: "This week, be ready to say: 'The Bible presents hell as the just consequence of rejecting God, and it presents Christ as the way of escape.'",
     behind: "A struggle with the justice of God or a desire to avoid the seriousness of sin and judgment.",
