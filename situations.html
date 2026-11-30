@@ -109,7 +109,7 @@ function showSituation(item) {
   }
   let reading = '';
   if (item.furtherReading && item.furtherReading.length) {
-    reading = '<h3>For Further Reading</h3><ul>' + item.furtherReading.map(b => `<li><a href="${b.url}" target="_blank" rel="noopener">${b.title}</a></li>`).join('') + '</ul>';
+    reading = '<h3>For Further Reading</h3><ul>' + item.furtherReading.map(b => `<li><a href="${b.url}" target="_blank" rel="noopener">${b.title}</a>${b.note ? ' — ' + b.note : ''}</li>`).join('') + '</ul>';
   }
   let reflect = '';
   if (item.reflect) {
