@@ -26,6 +26,7 @@ const situations = [
 {
     id: "dont-judge",
     title: "Don't judge me / Christians are judgmental",
+    video: "https://www.youtube.com/embed/ibCFKbrSHzQ",
     reflect: "When someone says 'don't judge me,' are they reacting to hypocrisy, or avoiding accountability?",
     action: "This week, when a moral topic comes up, ask: 'Can we look at what the Bible actually says about this together?'",
     behind: "A desire to avoid moral accountability or a reaction to unkind Christians. Sometimes a misunderstanding of what judgment means.",
