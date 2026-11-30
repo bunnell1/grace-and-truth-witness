@@ -38,6 +38,7 @@ const situations = [
 {
     id: "evolution",
     title: "Evolution proves the Bible is wrong",
+    video: "https://www.youtube.com/embed/F6SYj2CWZTA",
     reflect: "When someone says evolution proves the Bible is wrong, have they usually studied both carefully?",
     action: "This week, ask one person: 'Which parts of the Bible do you think evolution contradicts?' Then offer to look at one passage together.",
     behind: "A common assumption that science and the Bible are in conflict, often without careful study of either.",
