@@ -62,6 +62,7 @@ const situations = [
 {
     id: "spiritual-not-religious",
     title: "I'm spiritual but not religious",
+    video: "https://www.youtube.com/embed/-ixLFBSzDfA",
     reflect: "What do people usually mean when they say they are spiritual but not religious?",
     action: "This week, ask someone what they mean by spiritual, then share John 4:24.",
     behind: "A desire for personal spirituality without accountability or institutional religion. Often a reaction to bad experiences with church.",
