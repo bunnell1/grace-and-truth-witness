@@ -128,8 +128,14 @@ function showSituation(item) {
       <p style="font-size:0.85rem;color:#6B6560;margin-top:0.4rem;">Short video illustration. A preparation aid for sharing the gospel.</p>
     </div>`;
   }
+  document.title = item.title + ' | Sharing the Gospel | Grace & Truth Witness';
+  let meta = document.querySelector('meta[name="description"]');
+  if (!meta) { meta = document.createElement('meta'); meta.name = 'description'; document.head.appendChild(meta); }
+  meta.content = 'How to respond when someone says "' + item.title + '". Biblical principles and sample responses for sharing the gospel.';
+
   detail.innerHTML = `
     <h2>${item.title}</h2>
+    <p style="font-size:0.85rem;margin-bottom:1rem;"><a href="#" onclick="navigator.share ? navigator.share({title: document.title, url: location.href}) : navigator.clipboard.writeText(location.href).then(() => alert('Link copied')); return false;">Share this page</a></p>
     ${video}
     ${behind}
     <h3>Biblical Principles</h3>
