@@ -9,7 +9,7 @@ const situations = [
     principles: "Hell is the just consequence of rejecting God. God's love is shown in providing a way of escape through Christ.",
     scriptures: ["Matthew 25:46", "John 3:16", "2 Peter 3:9"],
     responses: ["Hell is a hard doctrine. The Bible presents it as the just consequence of rejecting the God who made us. The good news is that God has provided a way of escape."],
-    furtherReading: [{ title: "Erasing Hell", url: "https://www.amazon.com/Erasing-Hell-What-God-About/dp/0781407257", note: "Francis Chan" }]
+    furtherReading: [{ title: "Erasing Hell", url: "https://www.amazon.com/Erasing-Hell-What-God-About/dp/0781407257?tag=graceandtr0b1-20", note: "Francis Chan" }]
   },
 {
     id: "all-religions",
@@ -21,7 +21,7 @@ const situations = [
     principles: "Jesus claimed to be the only way (John 14:6). The gospel is exclusive in its claim about Christ and inclusive in its invitation to every person.",
     scriptures: ["John 14:6", "Acts 4:12", "1 Timothy 2:5"],
     responses: ["I hear that a lot. Jesus said He is the way, the truth, and the life, and that no one comes to the Father except through Him. That's a strong claim. What do you make of it?"],
-    furtherReading: [{ title: "Jesus Among Other Gods", url: "https://www.amazon.com/Jesus-Among-Other-Gods-Provocative/dp/0849943272", note: "Ravi Zacharias" }]
+    furtherReading: [{ title: "Jesus Among Other Gods", url: "https://www.amazon.com/Jesus-Among-Other-Gods-Provocative/dp/0849943272?tag=graceandtr0b1-20", note: "Ravi Zacharias" }]
   },
 {
     id: "dont-judge",
@@ -33,7 +33,7 @@ const situations = [
     principles: "Jesus warned against hypocritical judgment, but He also called people to repent. Love and truth go together.",
     scriptures: ["Matthew 7:1-5", "John 7:24", "Galatians 6:1"],
     responses: ["I don't want to judge you. I do want to be honest about what the Bible says. Can we look at that together?"],
-    furtherReading: [{ title: "The Reason for God", url: "https://www.amazon.com/Reason-God-Belief-Age-Skepticism/dp/1594483493", note: "Timothy Keller" }]
+    furtherReading: [{ title: "The Reason for God", url: "https://www.amazon.com/Reason-God-Belief-Age-Skepticism/dp/1594483493?tag=graceandtr0b1-20", note: "Timothy Keller" }]
   },
 {
     id: "evolution",
@@ -45,7 +45,7 @@ const situations = [
     principles: "The Bible is not a science textbook. It tells us who made the world and why. Many Christians hold different views on the details of origins.",
     scriptures: ["Genesis 1:1", "Psalm 19:1", "Colossians 1:16"],
     responses: ["What part of evolution do you think conflicts with the Bible? The main claim of Genesis is that God made the world."],
-    furtherReading: [{ title: "The Case for a Creator", url: "https://www.amazon.com/Case-Creator-Journalist-Investigates-Scientific/dp/0310241448", note: "Lee Strobel" }]
+    furtherReading: [{ title: "The Case for a Creator", url: "https://www.amazon.com/Case-Creator-Journalist-Investigates-Scientific/dp/0310241448?tag=graceandtr0b1-20", note: "Lee Strobel" }]
   },
 {
     id: "good-person",
@@ -57,7 +57,7 @@ const situations = [
     principles: "People naturally measure themselves by other people or by their own intentions. Scripture measures us by God's holy standard. No one is righteous by works (Romans 3:10-12, 23). The gospel is that Christ lived the perfect life we could not live and died the death we deserved.",
     scriptures: ["Romans 3:10-12", "Romans 3:23", "Isaiah 64:6", "Ephesians 2:8-9"],
     responses: ["I understand. Most of us think of ourselves as reasonably good. Can I ask—good compared to what? Compared to other people, or compared to God's perfect standard?", "The Bible says none of us meets that standard. That's why we need a Savior, not just a better version of ourselves."],
-    furtherReading: [{ title: "What Is the Gospel?", url: "https://www.amazon.com/What-Gospel-9Marks-Greg-Gilbert/dp/1433515008", note: "Greg Gilbert" }, { title: "The Gospel for Real Life", url: "https://www.amazon.com/dp/1576835073" }]
+    furtherReading: [{ title: "What Is the Gospel?", url: "https://www.amazon.com/What-Gospel-9Marks-Greg-Gilbert/dp/1433515008?tag=graceandtr0b1-20", note: "Greg Gilbert" }, { title: "The Gospel for Real Life", url: "https://www.amazon.com/dp/1576835073?tag=graceandtr0b1-20" }]
   },
 {
     id: "spiritual-not-religious",
@@ -69,7 +69,7 @@ const situations = [
     principles: "Jesus calls people into relationship with Himself and into the church. Spirituality without the gospel is incomplete.",
     scriptures: ["John 4:24", "Acts 2:42", "Hebrews 10:25"],
     responses: ["What do you mean by spiritual? Jesus said true worshipers worship the Father in spirit and truth."],
-    furtherReading: [{ title: "The Reason for God", url: "https://www.amazon.com/Reason-God-Belief-Age-Skepticism/dp/1594483493", note: "Timothy Keller" }]
+    furtherReading: [{ title: "The Reason for God", url: "https://www.amazon.com/Reason-God-Belief-Age-Skepticism/dp/1594483493?tag=graceandtr0b1-20", note: "Timothy Keller" }]
   },
 {
     id: "too-bad",
@@ -80,7 +80,7 @@ const situations = [
     principles: "No one is beyond the reach of the gospel. Christ died for sinners, not for the righteous.",
     scriptures: ["1 Timothy 1:15", "Romans 5:8", "Isaiah 1:18"],
     responses: ["The gospel is for people who know they need it. Jesus said He came to call sinners, not the righteous."],
-    furtherReading: [{ title: "The Gospel for Real Life", url: "https://www.amazon.com/dp/1576835073", note: "Jerry Bridges" }]
+    furtherReading: [{ title: "The Gospel for Real Life", url: "https://www.amazon.com/dp/1576835073?tag=graceandtr0b1-20", note: "Jerry Bridges" }]
   },
 {
     id: "lgbtq",
@@ -91,7 +91,7 @@ const situations = [
     principles: "Scripture teaches that sexual intimacy is for marriage between a man and a woman. Desire does not define us. The gospel offers forgiveness and a new identity in Christ.",
     scriptures: ["Genesis 1:27", "1 Corinthians 6:9-11", "Romans 1:26-27"],
     responses: ["This is a hard topic. The Bible speaks clearly about sexuality, and it also speaks clearly about forgiveness and new life in Christ. Can we look at what it says?"],
-    furtherReading: [{ title: "Is God Anti-Gay?", url: "https://www.amazon.com/God-Anti-Gay-Questions-Christians-ebook/dp/B00B7J0W3A", note: "Sam Allberry" }]
+    furtherReading: [{ title: "Is God Anti-Gay?", url: "https://www.amazon.com/God-Anti-Gay-Questions-Christians-ebook/dp/B00B7J0W3A?tag=graceandtr0b1-20", note: "Sam Allberry" }]
   },
 {
     id: "no-church",
@@ -102,7 +102,7 @@ const situations = [
     principles: "The New Testament assumes believers are part of a local church. Faith is personal, but it is not private.",
     scriptures: ["Hebrews 10:24-25", "Acts 2:42", "Ephesians 4:11-16"],
     responses: ["The Bible talks about believers gathering together. Is there a reason church has been hard for you?"],
-    furtherReading: [{ title: "Church Membership", url: "https://www.amazon.com/Church-Membership-Represents-Building-Churches-ebook/dp/B007RPROLO", note: "Jonathan Leeman" }]
+    furtherReading: [{ title: "Church Membership", url: "https://www.amazon.com/Church-Membership-Represents-Building-Churches-ebook/dp/B007RPROLO?tag=graceandtr0b1-20", note: "Jonathan Leeman" }]
   },
 {
     id: "raised-church",
@@ -113,7 +113,7 @@ const situations = [
     principles: "Being raised in church is not the same as knowing Christ. The gospel must be received personally.",
     scriptures: ["John 3:3", "Matthew 7:21-23"],
     responses: ["What did you hear growing up? Sometimes people grow up around church without ever hearing the gospel clearly."],
-    furtherReading: [{ title: "The Prodigal God", url: "https://www.amazon.com/Prodigal-God-Recovering-Heart-Christian-ebook/dp/B0017SYNZM", note: "Timothy Keller" }]
+    furtherReading: [{ title: "The Prodigal God", url: "https://www.amazon.com/Prodigal-God-Recovering-Heart-Christian-ebook/dp/B0017SYNZM?tag=graceandtr0b1-20", note: "Timothy Keller" }]
   },
 {
     id: "problem-of-evil",
@@ -124,7 +124,7 @@ const situations = [
     principles: "Scripture shows that God is sovereign, that evil is real, and that He has acted in Christ to overcome it. The cross is where a good God entered suffering.",
     scriptures: ["Romans 8:28", "Genesis 50:20", "John 16:33"],
     responses: ["That's a hard question. The Bible doesn't give us a neat explanation for every instance of suffering, but it does show us a God who entered suffering Himself on the cross."],
-    furtherReading: [{ title: "The Problem of Pain", url: "https://www.amazon.com/Problem-Pain-C-S-Lewis/dp/0060652969", note: "C.S. Lewis" }]
+    furtherReading: [{ title: "The Problem of Pain", url: "https://www.amazon.com/Problem-Pain-C-S-Lewis/dp/0060652969?tag=graceandtr0b1-20", note: "C.S. Lewis" }]
   },
 {
     id: "science-faith",
@@ -135,7 +135,7 @@ const situations = [
     principles: "The God who made the world is the God who reveals Himself in Scripture. Science describes the creation; the Bible tells us why it exists and who made it.",
     scriptures: ["Genesis 1:1", "Psalm 19:1", "Colossians 1:16"],
     responses: ["Many scientists are Christians. The question is not whether science and faith can coexist, but whether the God of the Bible is the God who made the world science studies."],
-    furtherReading: [{ title: "The Case for a Creator", url: "https://www.amazon.com/Case-Creator-Journalist-Investigates-Scientific/dp/0310241448", note: "Lee Strobel" }]
+    furtherReading: [{ title: "The Case for a Creator", url: "https://www.amazon.com/Case-Creator-Journalist-Investigates-Scientific/dp/0310241448?tag=graceandtr0b1-20", note: "Lee Strobel" }]
   },
 {
     id: "bible-contradictions",
@@ -147,7 +147,7 @@ const situations = [
     principles: "Apparent difficulties are best examined with the text itself. The Bible has been carefully preserved and the main message is clear.",
     scriptures: ["2 Timothy 3:16", "Psalm 19:7"],
     responses: ["Which parts do you have in mind? I'd rather look at a specific passage than talk about contradictions in general."],
-    furtherReading: [{ title: "Can We Trust the Gospels?", url: "https://www.amazon.com/Can-Trust-Gospels-Peter-Williams/dp/1433552954", note: "Peter J. Williams" }]
+    furtherReading: [{ title: "Can We Trust the Gospels?", url: "https://www.amazon.com/Can-Trust-Gospels-Peter-Williams/dp/1433552954?tag=graceandtr0b1-20", note: "Peter J. Williams" }]
   },
 {
     id: "bible-outdated",
@@ -158,7 +158,7 @@ const situations = [
     principles: "The Bible addresses the human heart, which does not change. Its message is as relevant today as when it was written.",
     scriptures: ["Hebrews 4:12", "Isaiah 40:8"],
     responses: ["Which parts feel outdated to you? The Bible's diagnosis of the human heart and its offer of a Savior still match what we see."],
-    furtherReading: [{ title: "Taking God at His Word", url: "https://www.amazon.com/Taking-God-His-Word-Necessary-ebook/dp/B00IFG0EPM", note: "Kevin DeYoung" }]
+    furtherReading: [{ title: "Taking God at His Word", url: "https://www.amazon.com/Taking-God-His-Word-Necessary-ebook/dp/B00IFG0EPM?tag=graceandtr0b1-20", note: "Kevin DeYoung" }]
   },
 {
     id: "hypocrites",
@@ -169,7 +169,7 @@ const situations = [
     principles: "The church is made of sinners who are being changed. Hypocrisy is real, but it does not change the truth of the gospel or the character of Christ.",
     scriptures: ["Romans 3:23", "1 John 1:8-9"],
     responses: ["You're right that the church is full of imperfect people. So am I. Point people to Jesus, not to imperfect followers."],
-    furtherReading: [{ title: "The Prodigal God", url: "https://www.amazon.com/Prodigal-God-Recovering-Heart-Christian-ebook/dp/B0017SYNZM", note: "Timothy Keller" }]
+    furtherReading: [{ title: "The Prodigal God", url: "https://www.amazon.com/Prodigal-God-Recovering-Heart-Christian-ebook/dp/B0017SYNZM?tag=graceandtr0b1-20", note: "Timothy Keller" }]
   },
 {
     id: "trinity",
@@ -180,7 +180,7 @@ const situations = [
     principles: "The Trinity is how God has revealed Himself. It is not a human invention. We accept it because Scripture teaches it.",
     scriptures: ["Matthew 28:19", "John 1:1", "2 Corinthians 13:14"],
     responses: ["It is hard to grasp. The Bible presents one God who is Father, Son, and Spirit. What part is hardest for you?"],
-    furtherReading: [{ title: "Delighting in the Trinity", url: "https://www.amazon.com/Delighting-Trinity-Introduction-Christian-Faith/dp/0830839836", note: "Michael Reeves" }]
+    furtherReading: [{ title: "Delighting in the Trinity", url: "https://www.amazon.com/Delighting-Trinity-Introduction-Christian-Faith/dp/0830839836?tag=graceandtr0b1-20", note: "Michael Reeves" }]
   },
 {
     id: "crusades",
@@ -191,7 +191,7 @@ const situations = [
     principles: "The failures of Christians do not change the truth of the gospel or the character of Christ. The church is made of sinners.",
     scriptures: ["Romans 3:23", "1 John 1:8-9"],
     responses: ["The church has done wrong things. So have I. The question is still whether Jesus is who He claimed to be."],
-    furtherReading: [{ title: "The Case for Christ", url: "https://www.amazon.com/Case-Christ-Journalist-Personal-Investigation/dp/0310345863", note: "Lee Strobel" }]
+    furtherReading: [{ title: "The Case for Christ", url: "https://www.amazon.com/Case-Christ-Journalist-Personal-Investigation/dp/0310345863?tag=graceandtr0b1-20", note: "Lee Strobel" }]
   },
 {
     id: "why-jesus",
@@ -202,7 +202,7 @@ const situations = [
     principles: "Jesus claimed to be God and rose from the dead. Other religious figures did not. The gospel stands or falls on who Jesus is.",
     scriptures: ["John 14:6", "1 Corinthians 15:3-4", "Acts 4:12"],
     responses: ["What do you think is unique about Jesus? He claimed to be God and rose from the dead. That's different from other religious leaders."],
-    furtherReading: [{ title: "Jesus Among Other Gods", url: "https://www.amazon.com/Jesus-Among-Other-Gods-Provocative/dp/0849943272", note: "Ravi Zacharias" }]
+    furtherReading: [{ title: "Jesus Among Other Gods", url: "https://www.amazon.com/Jesus-Among-Other-Gods-Provocative/dp/0849943272?tag=graceandtr0b1-20", note: "Ravi Zacharias" }]
   }
 ];;
 
@@ -215,7 +215,7 @@ const modules = [
     why: "People are more open to hearing when they feel understood. Listening also helps you avoid answering a question they did not ask.",
     scriptures: ["James 1:19", "Proverbs 18:13"],
     homework: ["In your next conversation, ask two questions before you share any answer.", "Write down what you heard underneath the words and check it with the person."],
-    furtherReading: [{ title: "Questioning Evangelism", url: "https://www.amazon.com/dp/0825447801", note: "Randy Newman" }]
+    furtherReading: [{ title: "Questioning Evangelism", url: "https://www.amazon.com/dp/0825447801?tag=graceandtr0b1-20", note: "Randy Newman" }]
   },
   {
     id: "gospel-clarity",
@@ -225,7 +225,7 @@ const modules = [
     why: "A clear outline keeps the conversation focused on Christ and makes it easier for the other person to understand what is being asked of them.",
     scriptures: ["Romans 1:16", "1 Corinthians 15:3-4", "Acts 2:38"],
     homework: ["Write the gospel in four short sentences (God, man, Christ, response).", "Share that outline with one person this week."],
-    furtherReading: [{ title: "What Is the Gospel?", url: "https://www.amazon.com/What-Gospel-9Marks-Greg-Gilbert/dp/1433515008", note: "Greg Gilbert" }, { title: "The Gospel and Personal Evangelism", url: "https://www.amazon.com/Gospel-Personal-Evangelism-Foreword-Mahaney-ebook/dp/B0017JWL28", note: "Mark Dever" }]
+    furtherReading: [{ title: "What Is the Gospel?", url: "https://www.amazon.com/What-Gospel-9Marks-Greg-Gilbert/dp/1433515008?tag=graceandtr0b1-20", note: "Greg Gilbert" }, { title: "The Gospel and Personal Evangelism", url: "https://www.amazon.com/Gospel-Personal-Evangelism-Foreword-Mahaney-ebook/dp/B0017JWL28?tag=graceandtr0b1-20", note: "Mark Dever" }]
   },
   {
     id: "rejection",
@@ -235,7 +235,7 @@ const modules = [
     why: "Remembering that rejection is normal keeps you from taking it personally and quitting. Faithfulness is measured by speaking, not by the response.",
     scriptures: ["John 15:18", "2 Timothy 2:24-25"],
     homework: ["Pray for one person who has rejected the gospel.", "Write down one way you can respond kindly the next time you hear no."],
-    furtherReading: [{ title: "Honest Evangelism", url: "https://www.amazon.com/Honest-Evangelism-Rico-Tice/dp/190991939X", note: "Rico Tice" }]
+    furtherReading: [{ title: "Honest Evangelism", url: "https://www.amazon.com/Honest-Evangelism-Rico-Tice/dp/190991939X?tag=graceandtr0b1-20", note: "Rico Tice" }]
   },
   {
     id: "sovereignty",
@@ -245,7 +245,7 @@ const modules = [
     why: "Holding both truths together frees you from anxiety about results while still calling you to speak. You can rest and still be faithful.",
     scriptures: ["Acts 13:48", "Romans 10:14-15"],
     homework: ["Read Acts 13:48 and Romans 10:14-15 side by side.", "Write a short prayer that trusts God with the result while asking for boldness to speak."],
-    furtherReading: [{ title: "Evangelism and the Sovereignty of God", url: "https://www.amazon.com/dp/083083799X", note: "J.I. Packer" }]
+    furtherReading: [{ title: "Evangelism and the Sovereignty of God", url: "https://www.amazon.com/dp/083083799X?tag=graceandtr0b1-20", note: "J.I. Packer" }]
   },
   {
     id: "boldness",
@@ -255,7 +255,7 @@ const modules = [
     why: "Boldness is a gift, not a personality trait. Asking for it reminds you that the Spirit is the one who opens mouths and hearts.",
     scriptures: ["Acts 4:29-31", "Ephesians 6:19-20"],
     homework: ["Pray Acts 4:29 each morning this week.", "Look for one opportunity to speak and take it."],
-    furtherReading: [{ title: "When People Are Big and God Is Small", url: "https://www.amazon.com/dp/1629958077", note: "Edward Welch" }]
+    furtherReading: [{ title: "When People Are Big and God Is Small", url: "https://www.amazon.com/dp/1629958077?tag=graceandtr0b1-20", note: "Edward Welch" }]
   },
   {
     id: "family",
@@ -265,7 +265,7 @@ const modules = [
     why: "Family sees your life up close. Consistent humility and prayer over time often opens more doors than a single conversation.",
     scriptures: ["1 Peter 3:1-2", "Deuteronomy 6:6-7"],
     homework: ["Pray daily for one family member.", "Look for one natural opening this week and speak briefly."],
-    furtherReading: [{ title: "Leading Your Child to Christ", url: "https://www.amazon.com/dp/1938267842" }]
+    furtherReading: [{ title: "Leading Your Child to Christ", url: "https://www.amazon.com/dp/1938267842?tag=graceandtr0b1-20" }]
   },
   {
     id: "fear-of-man",
@@ -275,7 +275,7 @@ const modules = [
     why: "Naming the fear helps you bring it to God instead of being controlled by it. Boldness grows as the fear of God grows.",
     scriptures: ["Proverbs 29:25", "Matthew 10:28", "Galatians 1:10"],
     homework: ["Write down one conversation you have avoided and why.", "Pray that God would give you a greater fear of Him than of people.", "Ask one trusted believer to pray with you about a specific person."],
-    furtherReading: [{ title: "When People Are Big and God Is Small", url: "https://www.amazon.com/dp/1629958077", note: "Edward Welch" }]
+    furtherReading: [{ title: "When People Are Big and God Is Small", url: "https://www.amazon.com/dp/1629958077?tag=graceandtr0b1-20", note: "Edward Welch" }]
   },
   {
     id: "follow-up",
@@ -285,7 +285,7 @@ const modules = [
     why: "Following up keeps the door open and shows genuine care. It also gives the Spirit more opportunities to work.",
     scriptures: ["1 Corinthians 3:6-7", "Colossians 4:5-6"],
     homework: ["Send a short follow-up message to someone you have spoken with.", "Offer one next step (a passage, a book, or an invitation).", "Pray for that person by name this week."],
-    furtherReading: [{ title: "Honest Evangelism", url: "https://www.amazon.com/Honest-Evangelism-Rico-Tice/dp/190991939X", note: "Rico Tice" }]
+    furtherReading: [{ title: "Honest Evangelism", url: "https://www.amazon.com/Honest-Evangelism-Rico-Tice/dp/190991939X?tag=graceandtr0b1-20", note: "Rico Tice" }]
   },
   {
     id: "objections",
@@ -295,7 +295,7 @@ const modules = [
     why: "Familiarity with common objections keeps you from being surprised and helps you stay calm and clear.",
     scriptures: ["1 Peter 3:15", "2 Timothy 2:24-25"],
     homework: ["Review three situations on this site that you are most likely to hear.", "Practice one response out loud.", "Pray for an opportunity to use it."],
-    furtherReading: [{ title: "Questioning Evangelism", url: "https://www.amazon.com/dp/0825447801", note: "Randy Newman" }]
+    furtherReading: [{ title: "Questioning Evangelism", url: "https://www.amazon.com/dp/0825447801?tag=graceandtr0b1-20", note: "Randy Newman" }]
   },
 ];
 
