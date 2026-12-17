@@ -21,7 +21,10 @@ const situations = [
     principles: "Jesus claimed to be the only way (John 14:6). The gospel is exclusive in its claim about Christ and inclusive in its invitation to every person.",
     scriptures: ["John 14:6", "Acts 4:12", "1 Timothy 2:5"],
     responses: ["I hear that a lot. Jesus said He is the way, the truth, and the life, and that no one comes to the Father except through Him. That's a strong claim. What do you make of it?"],
-    furtherReading: [{ title: "Jesus Among Other Gods", url: "https://www.amazon.com/Jesus-Among-Other-Gods-Provocative/dp/0849943272?tag=graceandtr0b1-20", note: "Ravi Zacharias" }]
+    furtherReading: [
+      { title: "Mere Christianity", url: "https://www.amazon.com/Mere-Christianity-Lewis-Signature-Classics-ebook/dp/B002BD2UR0?tag=graceandtr0b1-20", note: "C.S. Lewis" },
+      { title: "Jesus Among Other Gods", url: "https://www.amazon.com/Jesus-Among-Other-Gods-Provocative/dp/0849943272?tag=graceandtr0b1-20", note: "Ravi Zacharias" }
+    ]
   },
 {
     id: "dont-judge",
@@ -202,7 +205,10 @@ const situations = [
     principles: "Jesus claimed to be God and rose from the dead. Other religious figures did not. The gospel stands or falls on who Jesus is.",
     scriptures: ["John 14:6", "1 Corinthians 15:3-4", "Acts 4:12"],
     responses: ["What do you think is unique about Jesus? He claimed to be God and rose from the dead. That's different from other religious leaders."],
-    furtherReading: [{ title: "Jesus Among Other Gods", url: "https://www.amazon.com/Jesus-Among-Other-Gods-Provocative/dp/0849943272?tag=graceandtr0b1-20", note: "Ravi Zacharias" }]
+    furtherReading: [
+      { title: "Mere Christianity", url: "https://www.amazon.com/Mere-Christianity-Lewis-Signature-Classics-ebook/dp/B002BD2UR0?tag=graceandtr0b1-20", note: "C.S. Lewis" },
+      { title: "Jesus Among Other Gods", url: "https://www.amazon.com/Jesus-Among-Other-Gods-Provocative/dp/0849943272?tag=graceandtr0b1-20", note: "Ravi Zacharias" }
+    ]
   }
 ];;
 
