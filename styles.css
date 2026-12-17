@@ -120,6 +120,7 @@ html[data-theme="dark"] .verse-tip { background: #1E2420; color: #F4F1EA; }
 .verse-tip .vt-text { color: var(--text); }
 footer { text-align: center; color: var(--muted); font-size: 0.84rem; padding: 1.5rem 1.25rem; }
 footer a { color: var(--accent); margin: 0 0.4rem; }
+footer p { margin-left: auto; margin-right: auto; }
 @media (max-width: 700px) {
   .feature-grid { grid-template-columns: 1fr; }
   .header-inner { flex-wrap: wrap; }
